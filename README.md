@@ -100,6 +100,20 @@ streamlit run app.py
 
 > Add images of your dashboard here to make your project more attractive
 <img width="1240" height="1754" alt="s1_page-0001" src="https://github.com/user-attachments/assets/96071e0b-93b9-40d5-b6cb-23c6bc0a9220" />
+<img width="1240" height="1754" alt="s2_page-0001" src="https://github.com/user-attachments/assets/3e78b27f-dd4a-4729-bfa2-6ec385f44187" />
+
+<img width="1240" height="1754" alt="s3_page-0001" src="https://github.com/user-attachments/assets/ca489f39-0283-42ef-981b-d75cf530a208" />
+<img width="1240" height="1754" alt="s5_page-0001" src="https://github.com/user-attachments/assets/8ea91c86-154a-4b50-a8a9-3f00a1a4d80e" />
+<img width="1240" height="1754" alt="s6_page-0001" src="https://github.com/user-attachments/assets/1b073f3a-dc18-4e9a-a638-15de72762dff" />
+<img width="1240" height="1754" alt="s7_page-0001" src="https://github.com/user-attachments/assets/66ae6202-afda-430f-a97c-69bfdb19c436" />
+<img width="1240" height="1754" alt="s8_page-0001" src="https://github.com/user-attachments/assets/885c1e6c-93ce-43c5-98b2-65bfabc0139e" />
+
+
+
+
+
+
+
 
 ---
 
